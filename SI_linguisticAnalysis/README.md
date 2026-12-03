@@ -1,1 +1,1 @@
-# ConfAI (simultaneous interpreting, linguistic analysis)
+# ConfAI | Simultaneous interpreting | Linguistic analysis
